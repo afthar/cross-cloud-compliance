@@ -10,7 +10,7 @@ The result: compliance teams work from quarterly spreadsheets, security teams wo
 
 This project replaces that with continuous, automated compliance posture reporting that translates cloud-native findings into framework-specific evidence. It runs on Lambda, costs under $150/month, and produces the same output that a six-figure CSPM platform would — scoped to Australian regulatory requirements.
 
-Built from real-world experience running cross-cloud compliance across a 5-account AWS Organization and 32 GCP projects under RFFR Category 1 obligations.
+Built from experience running cross-cloud compliance in a regulated Australian environment.
 
 ## Architecture
 
